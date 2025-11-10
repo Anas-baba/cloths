@@ -1,0 +1,88 @@
+img{
+    width: 100%;
+    height: 100%;
+}
+
+/* navbar css*/
+.nav_text{
+    display: flex;
+    gap:15px;
+    border: 1px solid black;
+    margin-left: 290px;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    color: white;
+    
+}
+.logo h1 {
+    font-weight: 800;
+    font-size: 30px;
+    padding-bottom:0 ;
+    padding-left: 15px;
+}
+#navbar{
+display: flex; 
+background-color: black;
+}
+.nav_btn{
+    margin-left: 200px;
+    background-color: rgb(252, 173, 4);
+    color:white;
+     border-radius: 35px;
+     padding: 10px 20px;
+     height: 50px;
+    margin-top: 18px; 
+    outline: none;
+}
+.image{
+    display: flex;
+    gap:10px ;
+    border-radius: 5px;
+    margin-top: 30px;
+}
+.head{
+    justify-content: center;
+    text-align: center;
+    font-size: 60px;
+}
+
+.totop{
+  background: wheat;
+  position: fixed;
+  bottom: 16px;
+  right: 32px;
+  width: 50px;
+  height: 50px;
+  justify-content: center;
+  align-items: center;
+  
+  border-radius: 50%;
+  border: 3px solid purple;
+  display: flex;
+  font-size: 32px;
+  text-decoration: none;
+}
+
+.scrolltop{
+    animation-name: appear;
+    animation-timeline: scroll(y);
+}
+@keyframes appear{
+    0%{
+        opacity: 0;
+        display: none;
+        position: fixed;
+    }
+    100%{
+        opacity: 1;
+        display: block;
+        position: fixed;
+    }
+}
+
+html{
+    scroll-behavior: smooth;
+}
